@@ -1,0 +1,24 @@
+{
+    "baseDirPath": "/Applications/ti/ccs2110/ccs/Code Composer Studio.app/Contents/Resources/app/plugins/ccstudio-ai/extension/dist",
+    "lastUpdated": "Tue, 08 Dec 2026 18:28:49 GMT",
+    "servers": {
+        "log": {
+            "serverUrl": "http://127.0.0.1:49228/log"
+        },
+        "telemetry": {
+            "serverUrl": "http://127.0.0.1:49228/telemetry"
+        },
+        "debug": {
+            "serverUrl": "http://127.0.0.1:49228/mcp/debug"
+        },
+        "project": {
+            "serverUrl": "http://127.0.0.1:49228/mcp/project"
+        },
+        "serial": {
+            "serverUrl": "http://127.0.0.1:49228/mcp/serial"
+        },
+        "sysconfig": {
+            "serverUrl": "http://127.0.0.1:49230/mcp"
+        }
+    }
+}

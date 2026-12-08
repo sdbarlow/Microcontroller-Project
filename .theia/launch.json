@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "all_seeing_eye",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "all_seeing_eye"
+            },
+            "targetConfig": "/Users/sethbarlow/workspace_ccstheia/all_seeing_eye/targetConfigs/MSP430FR6989.ccxml"
+        }
+    ]
+}
